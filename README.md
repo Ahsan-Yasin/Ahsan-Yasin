@@ -1,4 +1,6 @@
-<h1 align="center">Hi, I'm Ahsan Yasin 👋</h1>
+<p align="center">
+  <img src="assets/binary-banner.svg" alt="Ahsan Yasin: building AI automation, video pipelines and apps" width="100%">
+</p>
 
 <p align="center">
   <b>CS student and developer building AI automation, video pipelines and full-stack web &amp; mobile apps.</b>
