@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>CS student and developer building AI automation, video pipelines and full-stack web &amp; mobile apps.</b>
+  <b>SE student and developer building AI automation, video pipelines and full-stack web &amp; mobile apps.</b>
 </p>
 
 <p align="center">
